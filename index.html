@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Repaso DAW</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 DAW Quiz Master</h1>
+
+        <div id="setup-container">
+            <p>Selecciona una asignatura para empezar:</p>
+            <select id="asignatura-select"></select>
+            <button onclick="empezarTest()">Empezar Test</button>
+        </div>
+
+        <div id="quiz-container" class="hidden">
+            <div class="header-quiz">
+                <button class="btn-volver" onclick="volverAlMenu()">⬅️ Volver</button>
+                <div id="progreso"></div>
+            </div>
+            
+            <div id="pregunta-texto"></div>
+            <div id="opciones-container"></div>
+            
+            <div id="feedback" class="hidden"></div>
+            
+            <button id="next-btn" class="hidden" onclick="siguientePregunta()">Siguiente Pregunta ➡️</button>
+        </div>
+
+        <div id="resultado-container" class="hidden">
+            <h2>🏁 Test Finalizado</h2>
+            <p id="puntuacion"></p>
+            <div class="botones-final">
+                <button onclick="location.reload()">🔄 Reintentar</button>
+                <button class="btn-volver" onclick="volverAlMenu()">🏠 Menú Principal</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

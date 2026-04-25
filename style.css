@@ -1,0 +1,140 @@
+/* Variables para cambiar colores fácilmente */
+:root {
+    --bg-dark: #121212;
+    --card-bg: #1e1e1e;
+    --primary: #bb86fc; /* Morado neón */
+    --secondary: #03dac6; /* Turquesa */
+    --text: #e0e0e0;
+    --correct: #4caf50;
+    --incorrect: #cf6679;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+h1 {
+    color: var(--primary);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Selector y botones principales */
+select {
+    width: 100%;
+    padding: 12px;
+    background: #2c2c2c;
+    color: white;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+button {
+    background: linear-gradient(135deg, var(--primary), #7c4dff);
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(187, 134, 252, 0.4);
+}
+
+/* Opciones del test */
+.opcion-btn {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #2c2c2c;
+    color: var(--text);
+    border: 1px solid rgba(255,255,255,0.1);
+    margin: 10px 0;
+    font-size: 0.95rem;
+}
+
+.opcion-btn:hover {
+    background: #383838;
+    border-color: var(--secondary);
+}
+
+/* Estados de feedback */
+.correcta {
+    background: rgba(76, 175, 80, 0.2) !important;
+    border: 2px solid var(--correct) !important;
+    color: white !important;
+}
+
+.incorrecta {
+    background: rgba(207, 102, 121, 0.2) !important;
+    border: 2px solid var(--incorrect) !important;
+    color: white !important;
+}
+
+#feedback {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.05);
+    font-size: 0.9rem;
+    line-height: 1.4;
+    border-left: 4px solid var(--secondary);
+}
+
+#progreso {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.hidden { display: none; }
+.header-quiz {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.btn-volver {
+    background: transparent !important;
+    border: 1px solid var(--primary) !important;
+    color: var(--primary) !important;
+    padding: 5px 12px !important;
+    font-size: 0.8rem !important;
+}
+
+.btn-volver:hover {
+    background: rgba(187, 134, 252, 0.1) !important;
+    transform: none !important;
+}
+.botones-final {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
